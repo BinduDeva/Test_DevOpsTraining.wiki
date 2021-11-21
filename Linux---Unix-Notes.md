@@ -59,4 +59,11 @@ Ex2: ls -1
 Output:a
 b
 c
+* pwd
+this will give the present working directory
+* cd {directory name}
+change directory
+_**to autofill the directory name type the first letter and press 'tab' then it will auto-fill the directory name**_
+'cd ..' will take you back to the previous directory
+_**if you give only 'cd' without mentioning a directory name, it will by default take you to home directory**_
 
