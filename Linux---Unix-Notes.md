@@ -35,23 +35,23 @@ this will create the file through cmd
 * ls
 to get the list of files in the current folder
 There are many options in the 'ls' commands
-> ls -a
+1. ls -a
 This will give the list of dot files Ex: '.profile','.bashrc','.bash_history'.
 file name starting with a '.' will be by default a hidden file and it will not be displayed with simple 'ls' command
 the space between ls and -a denotes the option, the space denotes the option and the option which we will be giving is -a.
-> ls -l
+2. ls -l
 -l denotes long list. 'ls -l' gives the long list of details of the fileswhich will have 7 parameters like file name, last updated time, its permissions etc.
-> ls -la
+3. ls -la
 this will give a long list of all the files along with the hidden files.
-> echo "{text to be inserted into the file}" > {file name}
+4. echo "{text to be inserted into the file}" > {file name}
 this will insert the text in the command to the file.
-> ls -t
+5. ls -t
 't' will give the recently updated files first.
 'ls -t' gives the list of all the files available in the folder sorted in the recently updated files first.
 'ls -lat' gives the list of all the files(including hidden files) available in the folder sorted in the recently updated files first. nothing but ascending order
-> ls -latr
+6. ls -latr
 this will be the same as 'ls -lat' but the files will be in descending order of updates. i.e., the files which are recently updated will be last.
-> ls -1
+7. ls -1
 usually ls will give all the file names in single line, 'ls -1' gives each file in a single line.
 Ex1: ls
 Output: a b c
@@ -63,7 +63,14 @@ c
 this will give the present working directory
 * cd {directory name}
 change directory
-_**to autofill the directory name type the first letter and press 'tab' then it will auto-fill the directory name**_
-'cd ..' will take you back to the previous directory
-_**if you give only 'cd' without mentioning a directory name, it will by default take you to home directory**_
+1.  _**to autofill the directory name type the first letter and press 'tab' then it will auto-fill the directory name**_
+2. _**'cd ..' will take you back to the previous directory which is one folder back**_(one branch up. Ex: if current directory is sample which is present inside home with the path home/sample, then 'cd..' will take you to home directory)
+3. _**if you give only 'cd' without mentioning a directory name, it will by default take you to home directory**_
+4. cd -
+This command will take you to the previously worked directory.
+
+* mkdir
+creates folder
+
+* 
 
