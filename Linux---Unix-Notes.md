@@ -16,6 +16,18 @@ Shell : Command line interpreter for Linux, this translates the commands entered
 **## Commands**:
 * ls {folder name}
 Ex: ls /bin
-
-
+* man {command}
+man is nothing but manual, when we want to know more about any command we can use this. 
+EX: man ls // this gives all the info about the command 'ls'
+type Q to come out of the man page
+* Clear
+to clear the commands on the page
+* history
+it gives the list of unread commands you have executed. Though the session is terminated and reconnected, this command provides the history of all the commands the user has executed.
+*.bash_history
+All the history will be stored under this.
+* who
+This will give the list of users that are currently logged in to the system.
+*whoami
+This command will give the current user you have logged in to. Like if I have logged in using my userid, 'whoami' gives my username.Since these are multi-user systems this command it wll be useful to check the current logged in user
 
