@@ -30,4 +30,24 @@ All the history will be stored under this.
 This will give the list of users that are currently logged in to the system.
 *whoami
 This command will give the current user you have logged in to. Like if I have logged in using my userid, 'whoami' gives my username.Since these are multi-user systems this command it wll be useful to check the current logged in user
+* touch {file name}
+this will create the file through cmd
+* ls
+to get the list of files in the current folder
+There are many options in the 'ls' commands
+> ls -a
+This will give the list of dot files Ex: '.profile','.bashrc','.bash_history'.
+file name starting with a '.' will be by default a hidden file and it will not be displayed with simple 'ls' command
+the space between ls and -a denotes the option, the space denotes the option and the option which we will be giving is -a.
+> ls -l
+-l denotes long list. 'ls -l' gives the long list of details of the fileswhich will have 7 parameters like file name, last updated time, its permissions etc.
+> ls -la
+this will give a long list of all the files along with the hidden files.
+> echo "{text to be inserted into the file}" > {file name}
+this will insert the text in the command to the file.
+> ls -t
+'t' will give the recently updated files first.
+'ls -t' gives the list of all the files available in the folder sorted in the recently updated files first.
+'ls -lat' gives the list of all the files(including hidden files) available in the folder sorted in the recently updated files first.
+> 
 
