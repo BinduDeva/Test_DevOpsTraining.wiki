@@ -48,6 +48,15 @@ this will insert the text in the command to the file.
 > ls -t
 't' will give the recently updated files first.
 'ls -t' gives the list of all the files available in the folder sorted in the recently updated files first.
-'ls -lat' gives the list of all the files(including hidden files) available in the folder sorted in the recently updated files first.
-> 
+'ls -lat' gives the list of all the files(including hidden files) available in the folder sorted in the recently updated files first. nothing but ascending order
+> ls -latr
+this will be the same as 'ls -lat' but the files will be in descending order of updates. i.e., the files which are recently updated will be last.
+> ls -1
+usually ls will give all the file names in single line, 'ls -1' gives each file in a single line.
+Ex1: ls
+Output: a b c
+Ex2: ls -1
+Output:a
+b
+c
 
