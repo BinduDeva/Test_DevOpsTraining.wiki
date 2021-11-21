@@ -59,6 +59,17 @@ Ex2: ls -1
 Output:a
 b
 c
+8. ls -R
+R denotes recursive, it will give list of all the files/folders in the current folder and the list of files in the sub directories as well.
+Ex: current directory has files/ folders a,b,c and c is a folder which contains x, y files. 
+Input: 'ls -R'
+Output:
+.:
+a b c
+
+./c:
+x y
+ 
 * pwd
 this will give the present working directory
 * cd {directory name}
@@ -68,9 +79,11 @@ change directory
 3. _**if you give only 'cd' without mentioning a directory name, it will by default take you to home directory**_
 4. cd -
 This command will take you to the previously worked directory.
+5. cd ../..
+This will take you to 2 folders back
+6. cd .
+this will give you the present directory similar to 'pwd'. the dot(.) means present working directory in all the commands.
 
 * mkdir
 creates folder
-
-* 
 
