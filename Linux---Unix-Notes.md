@@ -11,7 +11,7 @@ Shell : Command line interpreter for Linux, this translates the commands entered
 ![](https://github.com/BinduDeva/Test_DevOpsTraining/blob/4696308ecec99d079b55ea977797ecf8a53061bf/Linux%20Architecture.png)
 
 **## File System**
-
+![](https://github.com/BinduDeva/Test_DevOpsTraining/blob/4696308ecec99d079b55ea977797ecf8a53061bf/File%20System.png)
 
 **## Commands**:
 * ls {folder name}
