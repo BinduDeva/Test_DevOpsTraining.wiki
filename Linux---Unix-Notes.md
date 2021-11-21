@@ -8,7 +8,7 @@ Shell : Command line interpreter for Linux, this translates the commands entered
 * A user can run multiple programs at the same time, so Linux is a multi-tasking environment
 
 **## Linux Architecture:**
-
+![](https://github.com/BinduDeva/Test_DevOpsTraining/blob/4696308ecec99d079b55ea977797ecf8a53061bf/Linux%20Architecture.png)
 
 **## File System**
 
