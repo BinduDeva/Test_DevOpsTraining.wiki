@@ -44,6 +44,11 @@ This command will first check if the file 'test.txt' is existing in the current 
 _**?? QUERY??**_ Does this override the existing file content or will it append the content? 
 _**ANS:**_ this '>' is output redirector and it will copy the command out and will override the file contents(if the file exists) with the current command output .
 
+There will be a variable in Linux that will store the command execution status called '_**Exit Status**_'. This command will store every command status.
+* _**0**_ - Successsful
+* _**other than 0**_ - failure 
+_**Syntax to check exit status variable: echo $?**_
+
 
 
 
