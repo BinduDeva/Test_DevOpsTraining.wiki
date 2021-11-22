@@ -24,12 +24,26 @@ Other way to identify the type of machine, type
 * 'apt' if it is working then it is ubuntu 
 
 _**COMMANDS**_:
-* hostname - gives the name of my machine
-* logname - whoami and logname are similar, both will give the login user name
-* basename "$PWD" - present working folder name
-* cat {filename} - this will give the whole file contents in the command prompt
+* _**hostname**_ - gives the name of my machine
+* _**logname**_ - whoami and logname are similar, both will give the login user name
+* _**basename "$PWD"**_ - present working folder name
+* _**cat {filename}**_ - this will give the whole file contents in the command prompt
 you can give multiple filenames with the 'cat' command differentiating the files with a space like 'cat abc1 abc2' where abc1 and abc2 are 2 different files.
 The response also will be in the order of the file names
+* _**cp**_ - copies files
+Syntax for file copy : cp source dest
+Syntax for directory copy cp -r source dest
+* _**rm [options] {filename}**_ - deletes the file
+ -r denotes recursive
+ -f denotes forcefully, you cannot recover the file if it is forcefully deleted.
+ -i prompts you a question before deleting
+ -v means verbose, it will display the name of each file that is deleted.
+* _**touch**_ - to create empty files
+you can create multiples files as well with single execution of touch command
+* _**echo**_ - to display something
+
+_**TASK-**_ _**Know more about when to use single and double quotations.**_
+
 
 _**REDIRECTION OPERATORS**_:
 
