@@ -9,11 +9,45 @@ Similar to installing applications in windows, applications can be installed in 
 2. _**install**_ - to install
 3. _**update**_ - to update
 4. _**tree**_ - if you want to see it in tree manner
-5. _**sudo**_ - when permission is denied while executing a command to install any application, prefix 'sudo' to it.
+5. _**uninstall**_ - to uninstall an application
+6. _**sudo**_ - when permission is denied while executing a command to install any application, prefix 'sudo' to it.
   Ex: sudo apt-get install tree
 
 * _**chocolatey**_ is windows package manager
 
 _**Always execute 'apt-get update' before installing a package**_
+
+_**Command to Identify what kind of type of machine it is, use 'uname -a'**_
+
+Other way to identify the type of machine, type 
+* 'yum' if it is working then it is CentOS
+* 'apt' if it is working then it is ubuntu 
+
+_**COMMANDS**_:
+* hostname - gives the name of my machine
+* logname - whoami and logname are similar, both will give the login user name
+* basename "$PWD" - present working folder name
+* cat {filename} - this will give the whole file contents in the command prompt
+you can give multiple filenames with the 'cat' command differentiating the files with a space like 'cat abc1 abc2' where abc1 and abc2 are 2 different files.
+The response also will be in the order of the file names
+
+_**REDIRECTION OPERATORS**_:
+
+* _**>**_ - Output redirection
+* _**<**_ - input redirection
+* _**2>**_ - error redirection
+* _**>>**_ - append redirection
+
+* ls -l / > test.txt
+This command will first check if the file 'test.txt' is existing in the current directory, if it is existing then it will copy the list of all the files with long information(nothing but storing the output of the command ls -l) into the test.txt file. if the file is not available then it will create the file and then will copy the content to it.
+
+_**?? QUERY??**_ Does this override the existing file content or will it append the content? 
+_**ANS:**_ this '>' is output redirector and it will copy the command out and will override the file contents(if the file exists) with the current command output .
+
+
+
+
+
+
 
 
